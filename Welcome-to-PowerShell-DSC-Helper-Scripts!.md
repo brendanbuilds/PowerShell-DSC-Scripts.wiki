@@ -73,9 +73,9 @@ Upgrades follow a similar process to initial deployments:
 - **Reference Documentation**: [[Troubleshooting Guide](https://github.com/Esri/arcgis-powershell-dsc)](https://github.com/Esri/arcgis-powershell-dsc)
 
 ## Resources
-- **ArcGIS PowerShell DSC Module**: [[GitHub Repository](https://github.com/Esri/arcgis-powershell-dsc)](https://github.com/Esri/arcgis-powershell-dsc)
-- **PowerShell DSC Helper Scripts**: [[GitHub Repository](https://github.com/BrendanEsri/PowerShell-DSC-Scripts)](https://github.com/BrendanEsri/PowerShell-DSC-Scripts)
-- **Esri Developer Community**: [[Esri Dev Community](https://community.esri.com/t5/developers/ct-p/developers)](https://community.esri.com/t5/developers/ct-p/developers)
+- **[[ArcGIS PowerShell DSC Module](https://github.com/Esri/arcgis-powershell-dsc)](https://github.com/Esri/arcgis-powershell-dsc)**
+- **[[PowerShell DSC Helper Scripts](https://github.com/BrendanEsri/PowerShell-DSC-Scripts)](https://github.com/BrendanEsri/PowerShell-DSC-Scripts)**
+- **[[Esri Developer Community](https://community.esri.com/t5/developers/ct-p/developers)](https://community.esri.com/t5/developers/ct-p/developers)**
 
 ---
 This GitHub wiki serves as a guide for using PowerShell DSC to automate ArcGIS Enterprise installations and upgrades efficiently. For further inquiries, feel free to submit an issue on this repository.
