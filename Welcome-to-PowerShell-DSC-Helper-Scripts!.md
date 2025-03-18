@@ -24,12 +24,9 @@ Ensure you have the following before deploying:
 - Domain Service Account: `domain\SvcAccount`
 - MyEsri account (SAML logins are not supported for DSC downloads)
 - Required Ports Open:
-  - `:6443`, `:7443`, `:2443`, `:5985/:5986`, `:445`
-- Necessary file paths:
-  - `/Program Files/ArcGIS/Portal`
-  - `/arcgisportal/db`
-  - `/arcgisserver/config-store`
-  - `/Program Files/ArcGIS/Server`
+  - see full list of required ports for ArcGIS Enterprise [here](https://enterprise.arcgis.com/en/system-requirements/latest/windows/pdf/ports-enterprise-deploy-dgm.pdf) , as well as the Windows Remote Management ports used by PowerShell DSC `:5985/:5986`, and the SMB protocol port used by the transfer Helper Scripts `:445`
+- Necessary ArcGIS Enterprise file path exclusions added to your antivirus software:
+  - See [this document](https://trust.arcgis.com/en/customer-documents/ArcGIS_Enterprise_AV_Guidance.pdf?p=0.4890488106798805) in the ArcGIS Trust Center for full list of exclusion paths needed.  Note: ArcGIS login required.
 
 ### 2. Set Up PowerShell DSC Environment
 - Install the ArcGIS PowerShell DSC module:
