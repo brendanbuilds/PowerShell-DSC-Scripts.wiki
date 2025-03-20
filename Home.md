@@ -1,6 +1,6 @@
-# Automating ArcGIS Enterprise Installations and Upgrades with PowerShell DSC
+# Setting up your own ArcGIS PowerShell DSC deployment
 
-## Overview
+## Automating ArcGIS Enterprise Installations and Upgrades with PowerShell DSC Overview
 
 PowerShell DSC (Desired State Configuration) is a powerful tool for automating the deployment and management of ArcGIS Enterprise. This repository provides a set of PowerShell scripts that help standardize, simplify, and scale ArcGIS Enterprise deployments and upgrades.
 
