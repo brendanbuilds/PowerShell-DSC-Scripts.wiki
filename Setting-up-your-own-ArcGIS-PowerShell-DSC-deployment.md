@@ -41,7 +41,8 @@ For Disconnected Environments _In addition to the prerequisites listed above_
 - Run the `clearDscCache.ps1` and `localLcmSet.ps1` Helper Scripts to clean up and configure the PowerShell DSC environment
 - Install the ArcGIS PowerShell DSC module:
   - **[Installation Guide](https://github.com/Esri/arcgis-powershell-dsc/wiki/Getting-Started#install-powershell-dsc-module-for-arcgis)**
-- If in a disconnected environment, ensure all required files are downloaded manually to each machine in the deployment.
+  - Alternatively, you can use the `downloadUpgradeArcgisModule.ps1` Helper Script, which will remove any existing module from each machine and download the most-recent version of the ArcGIS module.  _This script requires internet access._
+- If in a disconnected environment, ensure all required files are downloaded manually to each machine in the deployment.  After downloading the module manually to the orchestration server, you may optionally use the `transferModule.ps1` script to move the module to each node in the deployment. _This script does not require internet access._
 
 ### 3. Set Up Server Environment
 - Define the folder structure for certificates, licenses, passwords, installers and patches (only needed if in a disconnected environment), DSC configuration files and helper scripts.
