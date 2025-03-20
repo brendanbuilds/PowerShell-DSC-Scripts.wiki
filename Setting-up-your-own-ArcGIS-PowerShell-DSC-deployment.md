@@ -37,17 +37,17 @@ For Disconnected Environments _In addition to the prerequisites listed above_
 - (If installing Enterprise 11.1+) The Microsoft IIS dependencies for Web Adaptor `Web Deploy 4.0` and the `ASP .NET 8.x Hosting Bundle`
 
 ### 2. Set Up PowerShell DSC Environment
-- Run the `enterPsSession.ps1` Helper Script to test for Windows Remote Management connectivity between nodes
-- Run the `clearDscCache.ps1` and `localLcmSet.ps1` Helper Scripts to clean up and configure the PowerShell DSC environment
+- Run the [`enterPsSession.ps1`](https://github.com/BrendanEsri/PowerShell-DSC-Scripts/blob/main/1_settingUpPowerShellDsc/enterPSSession.ps1) Helper Script to test for Windows Remote Management connectivity between nodes.
+- Run the [`clearDscCache.ps1`](https://github.com/BrendanEsri/PowerShell-DSC-Scripts/blob/main/1_settingUpPowerShellDsc/clearDscCache.ps1) and [`localLcmSet.ps1`](https://github.com/BrendanEsri/PowerShell-DSC-Scripts/blob/main/1_settingUpPowerShellDsc/localLcmSet.ps1) Helper Scripts to clean up and configure the PowerShell DSC environment
 - Install the ArcGIS PowerShell DSC module:
   - **[Installation Guide](https://github.com/Esri/arcgis-powershell-dsc/wiki/Getting-Started#install-powershell-dsc-module-for-arcgis)**
-  - Alternatively, you can use the `downloadUpgradeArcgisModule.ps1` Helper Script, which will remove any existing module from each machine and download the most-recent version of the ArcGIS module.  _This script requires internet access._
-- If in a disconnected environment, ensure all required files are downloaded manually to each machine in the deployment.  After downloading the module manually to the orchestration server, you may optionally use the `transferModule.ps1` script to move the module to each node in the deployment. _This script does not require internet access._
+  - Alternatively, you can use the [`downloadUpgradeArcgisModule.ps1`](https://github.com/BrendanEsri/PowerShell-DSC-Scripts/blob/main/2_settingUpArcgisModule/downloadUpgradeArcgisModule.ps1) Helper Script, which will remove any existing module from each machine and download the most-recent version of the ArcGIS module.  _This script requires internet access._
+- If in a disconnected environment, ensure all required files are downloaded manually to each machine in the deployment.  After downloading the module manually to the orchestration server, you may optionally use the [`transferModule.ps1`](https://github.com/BrendanEsri/PowerShell-DSC-Scripts/blob/main/2_settingUpArcgisModule/transferModule.ps1) script to move the module to each node in the deployment. _This script does not require internet access._
 
 ### 3. Set Up Server Environment
 - Define the folder structure for certificates, licenses, passwords, installers and patches (only needed if in a disconnected environment), DSC configuration files and helper scripts.
-- Transfer the certificates, licenses, any ODBC drivers, and installers and patches (if disconnected) to all nodes in the deployment using the `transferCertificates.ps1`, `transferLicenses.ps1`, `transferODBC.ps1`, and `transferInstallers.ps1` Helper Scripts
-- Generate password files using the `generatePwFiles.ps1` Helper Script
+- Transfer the certificates, licenses, any ODBC drivers, and installers and patches (if disconnected) to all nodes in the deployment using the [`transferCertificates.ps1`](https://github.com/BrendanEsri/PowerShell-DSC-Scripts/blob/main/3_settingUpServerEnvironment/transferCertificates.ps1), [`transferLicenses.ps1`](https://github.com/BrendanEsri/PowerShell-DSC-Scripts/blob/main/3_settingUpServerEnvironment/transferLicenses.ps1), [`transferODBC.ps1`](https://github.com/BrendanEsri/PowerShell-DSC-Scripts/blob/main/3_settingUpServerEnvironment/transferODBC.ps1), and [`transferInstallers.ps1`](https://github.com/BrendanEsri/PowerShell-DSC-Scripts/blob/main/3_settingUpServerEnvironment/forDisconnectedEnvironments/transferInstallers.ps1) Helper Scripts
+- Generate password files using the [`generatePwFiles.ps1`](https://github.com/BrendanEsri/PowerShell-DSC-Scripts/blob/main/3_settingUpServerEnvironment/generatePwFiles.ps1) Helper Script
 
 ### 4. Build the JSON Configuration File
 - Use a text editor like Visual Studio Code or Notepad++.
@@ -65,7 +65,7 @@ Use the `Invoke-ArcGISConfiguration` cmdlet to execute the deployment:
 ```powershell
 Invoke-ArcGISConfiguration -ConfigurationParametersFile "C:\Automation\dsc\BaseEnterpriseDeployment.json" -Mode InstallLicenseConfigure -DebugSwitch
 ```
-Alternatively, use the `InvokeScript_Install.ps1` Helper Script which performs both of the above commands for you.
+Alternatively, use the [`InvokeScript_Install.ps1`](https://github.com/BrendanEsri/PowerShell-DSC-Scripts/blob/main/4_deployment/InvokeScript_Install.ps1) Helper Script which performs both of the above commands for you.
 More details on the Invoke cmdlet:
 - **[Command Line Parameters](https://github.com/Esri/arcgis-powershell-dsc/wiki/PowerShell-DSC-ArcGIS-Module-Command-Line-Parameters)**
 
