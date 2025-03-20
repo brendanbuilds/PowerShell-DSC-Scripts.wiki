@@ -1,3 +1,5 @@
+# **Setting up your own ArcGIS PowerShell DSC deployment**
+
 # Automating ArcGIS Enterprise Installations and Upgrades with PowerShell DSC
 
 ## Overview
